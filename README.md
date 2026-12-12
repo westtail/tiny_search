@@ -26,6 +26,7 @@ Rubyで小さな検索エンジンを段階的に作りながら、Elasticsearch
 - `docs.json` — テスト用の英語文書16件（`{id: {title, body}}`）
 - `stepN_*.rb` — 各ステップの実装。`ruby step1_full_scan.rb ruby` のように実行
 - `logs/stepN.log` — 各ステップの実行ログ（日時、Rubyバージョン、コマンドと出力）
+- `python/` — Python版の小さな全文検索ライブラリ（転置インデックス + TF-IDF、AND検索）。使い方は [python/README.md](python/README.md)
 
 ## ステップ1のメモ
 
